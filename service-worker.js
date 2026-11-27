@@ -1,5 +1,5 @@
 
-const CACHE_NAME = "clipnest-v4";
+const CACHE_NAME = "creatorsnest-v5";
 
 const FILES_TO_CACHE = [
   "./",
@@ -42,7 +42,7 @@ self.addEventListener("fetch", event => {
     event.respondWith(
       fetch(event.request).catch(async () => {
         return await caches.match("./offline.html") ||
-          new Response("ClipNest is offline.", {
+          new Response("Creators Nest is offline.", {
             headers: { "Content-Type": "text/plain" }
           });
       })

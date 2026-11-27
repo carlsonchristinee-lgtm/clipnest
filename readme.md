@@ -1,8 +1,8 @@
-# ClipNest
+# Creators Nest
 
 Your personal clipboard library.
 
-ClipNest helps you save, organize, search, and reuse:
+Creators Nest helps you save, organize, search, and reuse:
 - Text and notes
 - Links
 - Images

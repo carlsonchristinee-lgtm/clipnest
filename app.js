@@ -798,7 +798,7 @@ function exportBackup() {
   const link = document.createElement("a");
 
   link.href = url;
-  link.download = "clipnest-backup.json";
+  link.download = "creatorsnest-backup.json";
 
   document.body.appendChild(link);
   link.click();
@@ -847,7 +847,7 @@ function importBackup(event) {
       showImportConfirmation();
     } catch {
       showStatus(
-        "That file isn't a valid ClipNest backup. Choose a ClipNest JSON backup.",
+        "That file isn't a valid Creators Nest backup. Choose a Creators Nest JSON backup.",
         "error"
       );
     }
@@ -917,6 +917,6 @@ $("exportButton").addEventListener("click", exportBackup);
 backupFile.addEventListener("change", importBackup);
 $("quickCaptureButton").addEventListener("click", quickCapture);
 
-// Start ClipNest.
+// Start Creators Nest.
 refreshFilters();
 renderAll();

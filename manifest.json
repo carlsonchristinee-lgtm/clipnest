@@ -1,7 +1,7 @@
 
 {
-  "name": "ClipNest",
-  "short_name": "ClipNest",
+  "name": "Creators Nest",
+  "short_name": "Creators Nest",
   "description": "Your personal clipboard library.",
   "start_url": "./index.html",
   "scope": "./",
